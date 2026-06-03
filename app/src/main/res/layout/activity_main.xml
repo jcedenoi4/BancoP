@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtBP"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="Banco Pichincha"
+        android:textColor="#002855"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imgLTitulo"
+        android:layout_width="36dp"
+        android:layout_height="45dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/txtBP"
+        app:layout_constraintEnd_toStartOf="@+id/txtBP"
+        app:layout_constraintTop_toTopOf="@+id/txtBP"
+        app:srcCompat="@drawable/ic_1logo" />
+
+    <TextView
+        android:id="@+id/txtVersion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Versión: 9.5.0"
+        android:textColorLink="#9b9b9b"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="@+id/txtBP"
+        app:layout_constraintStart_toStartOf="@+id/txtBP"
+        app:layout_constraintTop_toBottomOf="@+id/txtBP" />
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/txtMensaje"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtVersion"
+        app:srcCompat="@drawable/ic_logo" />
+
+    <TextView
+        android:id="@+id/txtMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="32dp"
+        android:text="Cuida tus contraseñas, no las compartas con nadie."
+        android:textColor="#002855"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/llhLogin"
+        app:layout_constraintEnd_toEndOf="@+id/imgLogo"
+        app:layout_constraintStart_toStartOf="@+id/imgLogo" />
+
+    <LinearLayout
+        android:id="@+id/llhLogin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="32dp"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/llhContacto"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:elevation="8dp"
+            android:text="Usuario y Contraseña"
+            android:textColor="#002855"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_persona"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#002855" />
+
+        <Button
+            android:id="@+id/btnHuella"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:elevation="8dp"
+            android:text="Huella / Face ID"
+            android:textColor="#002855"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_huella"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#002855" />
+
+        <Button
+            android:id="@+id/btnPing"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:elevation="8dp"
+            android:text="Pin de 6 dígitos"
+            android:textColor="#002855"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_ping"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#002855" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llhContacto"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toTopOf="@+id/txtCambioC"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/btnUbícacion"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text="Ubícanos"
+            android:textColor="#2B71B9"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_ubicacion"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#2B71B9" />
+
+        <Button
+            android:id="@+id/btnClave"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text="Clave digital"
+            android:textColor="#2B71B9"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_llave"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#2B71B9" />
+
+        <Button
+            android:id="@+id/btnTelefono"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text="LLámanos"
+            android:textColor="#2B71B9"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/ic_telefono"
+            app:iconGravity="textTop"
+            app:iconSize="24dp"
+            app:iconTint="#2B71B9" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtCambioC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="¿Ingresar con otro usuario?"
+        android:textColor="#2B71B9"
+        android:textSize="14sp"
+        android:textStyle="normal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/llhContacto"
+        app:layout_constraintStart_toStartOf="@+id/llhContacto" />
+</androidx.constraintlayout.widget.ConstraintLayout>
